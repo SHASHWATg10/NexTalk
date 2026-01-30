@@ -1,34 +1,112 @@
-🚀 NexTalk
+<div align="center">
 
-NexTalk is a real-time one-to-one chat application built with Flutter and Firebase, designed with a clean UI and modern chat experience.
-It supports user authentication, real-time messaging, unread message counts, and smooth chat navigation.
+# 💬 NexTalk  
+### Real-time Chat Application built with Flutter & Firebase  
 
-✨ Features
+🚀 Clean UI • 🔐 Secure Auth • ⚡ Real-time Messaging  
 
-🔐 User Authentication (Firebase Auth – Email & Password)
+![Flutter](https://img.shields.io/badge/Flutter-3.x-blue)
+![Firebase](https://img.shields.io/badge/Firebase-Enabled-orange)
+![Platform](https://img.shields.io/badge/Platform-Android-green)
+![Status](https://img.shields.io/badge/Status-Active-success)
 
-💬 Real-time 1-to-1 chat using Cloud Firestore
+</div>
 
-👥 Users list with last message preview
+---
 
-🔔 Unread message counter
+## ✨ Overview
 
-⏱️ Message timestamps
+**NexTalk** is a modern **real-time one-to-one chat application** built using  
+**Flutter** and **Firebase**, focusing on smooth UX, clean architecture, and
+scalable backend services.
 
-🔄 Real-time updates with streams
+It allows users to authenticate, chat instantly, view unread message counts,
+and experience a WhatsApp-like chat flow.
 
-📱 Responsive UI (Flutter ScreenUtil)
+---
 
-🎨 Custom app icon & branding
+## 🚀 Features
 
-🛠️ Tech Stack
+- 🔐 Email & Password Authentication (Firebase Auth)
+- 💬 Real-time 1-to-1 chat (Cloud Firestore)
+- 👥 User list with last message preview
+- 🔔 Unread message counter
+- ⏱️ Message timestamps
+- 🔄 Live updates using streams
+- 📱 Responsive UI (Flutter ScreenUtil)
+- 🎨 Custom app icon & branding
 
-Flutter (Dart)
+---
 
-Firebase Authentication
+## 🛠️ Tech Stack
 
-Cloud Firestore
+| Technology | Usage |
+|---------|------|
+| **Flutter** | UI & App Logic |
+| **Dart** | Programming Language |
+| **Firebase Auth** | Authentication |
+| **Cloud Firestore** | Real-time Database |
+| **Firebase Storage** | Media Storage |
+| **Provider** | State Management |
 
-Firebase Storage
+---
 
-Provider (State Management)
+## 📂 Project Structure
+
+```text
+lib/
+├── core/
+│   ├── constants/
+│   ├── models/
+│   ├── services/
+│   ├── utils/
+│   └── enums/
+│
+├── ui/
+│   ├── screens/
+│   │   ├── auth/
+│   │   ├── chats/
+│   │   ├── chat_room/
+│   │   └── splash/
+│   └── widgets/
+│
+└── main.dart
+```
+## 📸 Screenshots
+
+![Login Screen](screenshots/login.png)
+![Chat Screen](screenshots/chat.png)
+
+
+
+## 🚧 Future Enhancements
+
+- 👀 Seen / Delivered message indicators
+- 📷 Image & media sharing
+- 🔔 Push notifications using Firebase Cloud Messaging (FCM)
+- 👥 Group chat support
+- 📜 Chat pagination (load older messages)
+- 🌙 Dark mode support
+
+
+## 👨‍💻 Author
+
+**Shashwat Gupta**  
+Flutter & Firebase Developer  
+
+📧 Email: shashwat.gupta.sg10@gmail.com  
+
+> Passionate about building real-time mobile applications with clean architecture.
+
+## ⭐ Support
+
+If you find **NexTalk** useful or interesting:
+
+- ⭐ Star this repository
+- 🍴 Fork the project
+- 🐛 Report issues
+- 💡 Suggest new features
+
+Your support really motivates me to build more projects 🚀
+
+
