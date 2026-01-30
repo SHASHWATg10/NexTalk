@@ -1,16 +1,34 @@
-# chat_app
+🚀 NexTalk
 
-A new Flutter project.
+NexTalk is a real-time one-to-one chat application built with Flutter and Firebase, designed with a clean UI and modern chat experience.
+It supports user authentication, real-time messaging, unread message counts, and smooth chat navigation.
 
-## Getting Started
+✨ Features
 
-This project is a starting point for a Flutter application.
+🔐 User Authentication (Firebase Auth – Email & Password)
 
-A few resources to get you started if this is your first Flutter project:
+💬 Real-time 1-to-1 chat using Cloud Firestore
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+👥 Users list with last message preview
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+🔔 Unread message counter
+
+⏱️ Message timestamps
+
+🔄 Real-time updates with streams
+
+📱 Responsive UI (Flutter ScreenUtil)
+
+🎨 Custom app icon & branding
+
+🛠️ Tech Stack
+
+Flutter (Dart)
+
+Firebase Authentication
+
+Cloud Firestore
+
+Firebase Storage
+
+Provider (State Management)
